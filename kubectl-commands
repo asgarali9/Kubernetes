@@ -1,0 +1,85 @@
+asgarali_na@cloudshell:~/.kube (my-kubernete-t28)$ history
+    1  gcloud container clusters get-credentials aaliculster1 --zone southamerica-east1-a --project my-kubernete-t28
+    2  kubeconfig
+    3  ls -lah
+    4  cd .config/
+    5  ls
+    6  cd powershell/
+    7  ls
+    8  cd
+    9  la -l ~/.config/
+   10  ls -l ~/.kube/config
+   11  cat ./kube/config
+   12  kubectl node
+   13  kubectl nodes
+   14  kubectl get nodes
+   15  cat /home/asgarali_na/.kube/config 
+   16  gcloud container clusters get-credentials cluster-1 --zone us-east1-b --project my-kubernete-t28gcloud container clusters get-credentials cluster-1 --zone us-east1-b --project my-kubernete-t28
+   17  cat config
+   18  ls
+   19  cd cluster1
+   20  ls
+   21  cd cluster-1
+   22  kubectl cat config
+   23  kubectl get config
+   24  ~/.kube/config
+   25  kubectl config view
+   26  ls -lah
+   27  ~.kube 
+   28  cd kube
+   29  ls  -lah
+   30  cd .kube
+   31  ls
+   32  ls -lah
+   33  cat config
+   34  kubectl get nodes
+   35  kubectl get node
+   36  kubectl get nodes
+   37  gcloud container clusters get-credentials cluster-1 --zone us-east1-b --project my-kubernete-t28
+   38  ls -lah
+   39  cat config
+   40  kubectl get nodes
+   41  kubectl get pod
+   42  kubectl get pods
+   43  kubectl run nginex --image=nginx:1.16
+   44  kubectl get pod
+   45  kubectl get po
+   46  kubectl get po -o woid
+   47  kubectl describe pod nginx
+   48  kubectl describe po  nginx
+   49  kubectl describe po  nginex
+   50  kubectl get nodes
+   51  kubectl describe pod nginex
+   52  kubectl get svc
+   53  kubectl get svc -w
+   54  kubectl run jenkins --image=jenkins/jenkins:lts
+   55  kubectl get pods
+   56  kubectl describe pod jenkins
+   57  kubectl get svc -w
+   58  ls
+   59  ls lah
+   60  ls -lah
+   61  kubectl get nodes
+   62  kubectl get pods
+   63  kubectl describe pod jenkins
+   64  kubectl cd jenkins
+   65  cd jenkins
+   66  ls
+   67  kubectl exec -it jenkins -bin bash
+   68  kubectl exec -it jenkins --bin bash
+   69  kubectl exec -it jenkins /in bash
+   70  kubectl exec -it jenkins /bin bash
+   71  kubctl exec -it jenkins --bin/bash
+   72  kubectl exec -it jenkins --bin/bash
+   73  kubectl exec -it jenkins -- /bin/bash
+   74  kubectl cluster info
+   75  kubectl cluster-info
+   76  kubectl config get-contexts
+   77  kubectl get pod
+   78  kubectl get no
+   79  kubectl get no gke-cluster-1-default-pool-42d42842-k9z9
+   80  kubectl describe nod gke-cluster-1-default-pool-42d42842-k9z9
+   81  kubectl describe no gke-cluster-1-default-pool-42d42842-k9z9
+   82  kubectl describe svc
+   83  kubectl exec -it jenkins -- /bin/bash
+   84  history
